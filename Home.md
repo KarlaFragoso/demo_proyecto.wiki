@@ -5,7 +5,7 @@
     1. Planteamiento del problema
  
 3.  Descripción de la empresa
-    1.Giro de la empresa
+    1. Giro de la empresa
 
 4. Misión
     1. Lo que Define a la empresa
