@@ -1,0 +1,1 @@
+# Se analiza todos los puntos que originan la problematica
