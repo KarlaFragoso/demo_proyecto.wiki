@@ -26,5 +26,5 @@
    
 6. Organigrama
 7. Descripción de Funciones
-8.Glosario
+8. Glosario
 9. Firmas de Revisión y Autorización
